@@ -2,7 +2,7 @@
 
 > Prototype with made-up data. Not affiliated with Handshake. Every student, requirement, description and date is invented; only the company names are real.
 
-**Live:** LIVE-LINK-HERE
+**Live:** https://handshake-prototype-flax.vercel.app
 
 ## What it does
 
@@ -25,7 +25,10 @@ npm run build
 
 ## How I worked with AI
 
-YOUR WORDS: which tools you used (Claude for planning, code and copy) and the rules you follow with an agent. Suggested starting points to edit:
+I came up with the idea myself after months of using Handshake to search for internships. Once I'd planned it, I used Claude to refine the design and write the code. I tested it myself and asked for changes, like removing the orange warning text, then had Claude double-check the work and test the final build.
+
+My rules when working with an agent:
+
 - I pick the problem and make the product decisions; the agent writes code I can explain line by line.
 - I review every change in the browser before keeping it.
 - No real people or real data go into prompts or the prototype.
